@@ -12,7 +12,6 @@ Whether you're a recruiter, hiring manager, fellow learner, or data enthusiast, 
 
 Each project contains:
 
-- 📁 Complete Power BI Project (.pbix)
 - 📖 Detailed Project Documentation
 - 🖼 Dashboard Screenshots
 - 🧹 Power Query Transformations
