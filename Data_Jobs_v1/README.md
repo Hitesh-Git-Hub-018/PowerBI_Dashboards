@@ -1,6 +1,6 @@
 # Data Job Dashboard w/ Power BI
 
-![Dashboard Page 1](/Images/Dashboard_page_01.png)
+![Dashboard Page 1](/Images/Dashboard_01_page_01.png)
 
 ## Introduction
 
@@ -37,13 +37,13 @@ By transforming raw data into meaningful visualizations, this dashboard enables 
 ### Page 1: High-Level Market View
 
 
-![Dashboard Page 1](/Images/Dashboard_page_01.png)
+![Dashboard Page 1](/Images/Dashboard_01_page_01.png)
 
 The Main Dashboard provides a high-level overview of the global job market through interactive visualizations and key performance indicators. It highlights important metrics such as total job postings, median yearly salary, median hourly salary, and overall ratings. The dashboard also presents monthly job posting trends, the relationship between yearly and hourly salaries, job distribution across different roles, and a comparative summary of salary statistics by job title. Interactive filters enable users to explore the data dynamically and gain meaningful insights into employment trends across various data-related careers.
 
 ### Page 2: Job Title Drill Through
 
-![Dashboard Page 1](/Images/Dashboard_page_02.png)
+![Dashboard Page 1](/Images/Dashboard_01_page_02.png)
 
 The Job Role Drill-Through Dashboard offers a detailed analysis of an individual job role, allowing users to explore role-specific insights. It showcases median yearly and hourly salaries, the availability of work-from-home opportunities, degree requirements, and health insurance coverage. The dashboard also visualizes the global distribution of job locations, most popular job posting platforms, and the employment types associated with the selected role. This drill-through page enables users to gain a deeper understanding of job characteristics and hiring trends for a specific profession.
 
