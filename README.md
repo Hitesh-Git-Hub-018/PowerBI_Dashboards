@@ -132,6 +132,24 @@ Power-BI-Projects
 📂 **Project Folder:** [Data_Jobs_v2](/Data_Jobs_v2/README.md)
 
 ---
+## 🛒 Super Store Dashboard
+
+![Dashboard Page 1](/Images/Super_Store_Dashboard_page_01.png)
+
+### Highlights
+
+- Sales & Profit Analysis
+- Regional Performance Overview
+- Category & Sub-Category Insights
+- Customer & Order Analysis
+- Interactive Filters & Slicers
+- Business KPI Tracking
+- Clean & Modern Dashboard Design
+
+📂 **Project Folder:** [Super_Store_Dashboard](/Super_Store_Dashboard/README.md)
+
+---
+---
 
 # 🎯 Tools Used
 
