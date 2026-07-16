@@ -1,6 +1,6 @@
 # OLIST E-Commerce Executive Dashboard | Power BI
 
-![OLIST Executive Dashboard](/Images/OLIST_Dashboard_Main.png)
+![OLIST Executive Dashboard](/Images/OLIST_Dashboard_main.png)
 
 ## Introduction
 
@@ -40,7 +40,7 @@ The report consists of **three fully interactive pages**, allowing users to move
 
 ## Page 1 — Executive Overview
 
-![Executive Dashboard](/Images/OLIST_Dashboard_Main.png)
+![Executive Dashboard](/Images/OLIST_Dashboard_main.png)
 
 The Executive Dashboard provides a high-level overview of the business through key performance indicators and interactive visualizations. Users can analyze revenue, orders, customer distribution, payment methods, product categories, and regional sales performance using dynamic filters.
 
@@ -133,7 +133,7 @@ The Delivery & Logistics page focuses on operational performance by analyzing de
 
 📁 **Dataset**
 
-- 👉 [View Data Source Folder](/Brazilian%20E-Commerce/)
+- 👉 [View Data Source Folder](/OLIST_E_Commerce_Dashboard/Brazilian%20E-Commerce%20DataSet.zip)
 
 
 ---
