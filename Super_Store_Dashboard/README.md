@@ -28,6 +28,15 @@ This project showcases an interactive **Super Store Dashboard** built in **Micro
 This page provides a comprehensive overview of the Super Store's business performance through interactive visualizations. It highlights key metrics such as sales, profit, orders, and customer insights, allowing users to identify trends, compare performance across regions and categories, and explore the data using dynamic filters.
 
 ---
+### Dashboard Page 2
+
+![Dashboard Page 2](/Images/Super_Store_Dashboard_page_02.png)
+---
+## Project Files
+
+📊 **Power BI Dashboard (.pbix)**  
+👉 [View Interactive Dashboard](/Super_Store_Dashboard/Super_Store_Dashboard.pbix)
+
 
 ## Conclusion
 

@@ -69,6 +69,12 @@ The drill-through page provides a detailed analysis of an individual job role, h
 - Employment type distribution
 
 ---
+# Project Files
+
+📊 **Power BI Dashboard (.pbix)**
+
+- 👉 [View Interactive Dashboard](/Data_Jobs_v1/Data_Job_Dashboards.pbix)
+---
 
 ## Conclusion
 

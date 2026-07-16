@@ -48,6 +48,13 @@ Key highlights include:
 - One-click **Clear Slicers** button for resetting all filters
 
 ---
+# Project Files
+
+📊 **Power BI Dashboard (.pbix)**
+
+- 👉 [View Interactive Dashboard](/Data_Jobs_v2/Data%20Jobs%20Dashboard%202.0.pbix)
+
+---
 
 ## Conclusion
 
